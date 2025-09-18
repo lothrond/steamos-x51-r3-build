@@ -1,0 +1,23 @@
+
+# Copyright (C) 2025, lothrond <lothrond@proton.me>
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#    https://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+TARGET := x86_64
+PKGS := pkgs
+BASE_PKGS := $(PKGS)/base.$(TARGET)
+LINUX_PKGS := $(PKGS)/linux.$(TARGET)
+GFX_PKGS := $(PKGS)/graphics.$(TARGET)
+DESKTOP_PKGS := $(PKGS)/desktop.$(TARGET)
+GAMING_PKGS := $(PKGS)/gaming.$(TARGET)
+MEDIA_PKGS := $(PKGS)/media.$(TARGET)
+DEV_PKGS := $(PKGS)/dev.$(TARGET)

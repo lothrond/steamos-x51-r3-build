@@ -1,0 +1,13 @@
+# Additional (development) packages:
+git
+make
+cmake
+python
+htop
+btop
+iotop
+strace
+lm_sensors
+unzip
+wget
+distrobox

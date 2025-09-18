@@ -1,0 +1,5 @@
+# Linux kernel (linux-lts) packages:
+linux-atm
+linux-firmware
+linux-lts
+linux-tools

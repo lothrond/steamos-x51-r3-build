@@ -1,0 +1,12 @@
+## Broken makepkg PKGBUILD packages:
+#bcachefs-tools
+#bolt
+#dhcp
+#dmraid
+#f2fs-tools
+#mdadm
+#openvpn
+#parted
+#rp-pppoe
+#usbmuxd
+#virtualbox

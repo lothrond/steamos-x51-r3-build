@@ -1,0 +1,90 @@
+#!/bin/bash
+#
+# Copyright (C) 2025, lothrond <lothrond@proton.me>
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#    https://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+set -e
+
+# Needs build environment:
+source makepkg.conf
+
+# Set program information.
+PROGRAM=$(basename $0)
+INFO="Initialize all archlinux package source code repositories in packages file."
+COPY="Copyright (C) 2025, lothrond <lothrond@proton.me>"
+
+# Show help information.
+show_help() {
+	echo "${PROGRAM} - ${INFO}"
+	echo
+	echo "[USAGE]:"
+	echo "	${PROGRAM} [PACKAGE_FILE]"
+	echo
+	echo "[PACKAGE_FILE]:"
+	echo
+	echo "	A list of packages (packages.x86_84) to build"
+	echo
+	echo "[EXAMPLE]:"
+	echo "	${PROGRAM} packages.x86_64"
+	echo
+	echo "${COPY}"
+	exit 1
+}
+
+# Set package variable definition.
+# (Find this later.)
+pkg=""
+
+# Set package file read function operations.
+# (Also, do this later.)
+function viewpkgs() {
+	while read line; do
+		if echo "${line}" | grep -q "#"; then
+			:
+		else
+            pkg=$line
+            cd ${WORKDIR}/${DIR_SRC}/${pkg}
+		    # Sign packages.
+            gpg --detach-sign \
+                --pinentry-mode loopback \
+                --passphrase \
+                --passphrase-fd 0 \
+                --output *${PKGEXT}.sig --sign *${PKGEXT}
+        fi
+	done < "${file}"
+}
+
+# Needs a packages file.
+file="${1}"
+
+if [ "$#" -ne 1 ]; then
+	show_help
+fi
+
+# Verify packages file.
+case "${file}" in
+	# Read package file and,
+	# Initialize all archlinux package source code in package list.
+	"${PKGS_BASE[@]}" ) viewpkgs ;;
+	"${PKGS_LINUX[@]}" ) viewpkgs ;;
+	"${PKGS_BOOT[@]}" ) viewpkgs ;;
+	"${PKGS_GFX[@]}" ) viewpkgs ;;
+	"${PKGS_DESK[@]}" ) viewpkgs ;;
+	"${PKGS_GAME[@]}" ) viewpkgs ;;
+	"${PKGS_PLAY[@]}" ) viewpkgs ;;
+	"${PKGS_DEV[@]}" ) viewpkgs ;;
+	*) show_help ;
+esac
+
+exit $?

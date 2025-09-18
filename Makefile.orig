@@ -1,0 +1,54 @@
+# Copyright (C) 2025, lothrond <lothrond@proton.me>
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#    https://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+include config.mk
+
+all: all-pkgs
+
+all-pkgs: base-pkgs linux-pkgs desktop-pkgs gfx-pkgs gaming-pkgs media-pkgs dev-pkgs
+
+base-pkgs: $(BASE_PKGS)
+	@./build $(BASE_PKGS)
+	@./sign $(BASE_PKGS)
+	@./repo $(BASE_PKGS)
+	@./db $(BASE_PKGS)
+
+linux-pkgs: $(LINUX_PKGS)
+	@./build $(LINUX_PKGS)
+	@./sign $(LINUX_PKGS)
+	@./repo $(LINUX_PKGS)
+	@./db $(LINUX_PKGS)
+
+gfx-pkgs: $(GFX_PKGS)
+	./build $(GFX_PKGS)
+
+desktop-pkgs: $(DESKTOP_PKGS)
+	./build $(DESKTOP_PKGS)
+
+gaming-pkgs: $(GAMING_PKGS)
+	./build $(GAMING_PKGS)
+
+media-pkgs: $(MEDIA_PKGS)
+	./build $(MEDIA_PKGS)
+
+dev-pkgs: $(DEV_PKGS)
+	./build $(DEV_PKGS)
+
+all-clean: base-clean linux-clean
+
+base-clean: $(BASE_PKGS)
+	@./clean $(BASE_PKGS)
+
+linux-clean: $(LINUX_PKGS)
+	@./clean $(LINUX_PKGS)

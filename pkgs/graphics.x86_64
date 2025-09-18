@@ -1,0 +1,8 @@
+# Graphics (nvidia) packages:
+nvidia-lts
+nvidia-utils
+nvidia-settings
+lib32-nvidia-utils
+lib32-libvdpau
+lib32-vkd3d
+vkd3d

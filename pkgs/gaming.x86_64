@@ -1,0 +1,16 @@
+# Gaming (steam) packages:
+steam
+gamemode
+gamescope
+wine
+ttf-liberation
+#gdk-pixbuf2
+#lib32-gdk-pixbuf2
+#gtk2
+#lib32-gtk2
+#lib32-openal
+#pulseaudio-libs
+#lib32-libpulse
+#lib32-sdl2-compat
+#libcurl-compat
+#lib32-libcurl-compat
