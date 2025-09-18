@@ -1,117 +1,117 @@
 # Base system packages
-#alsa-utils
-#arch-install-scripts
-#archinstall
-#b43-fwcutter
-#base
-#bash-completion
-##bcachefs-tools # broken
-#bind
-##bolt # broken
-#brltty
-#btrfs-progs
-#clonezilla
-#cloud-init
-#cryptsetup
-#darkhttpd
-#ddrescue
-##dhcp  # broken
-#dhcpcd
-#diffutils
-#dmidecode
-##dmraid  # broken
-#dnsmasq
-#dosfstools
-#e2fsprogs
-#edk2
-#efibootmgr
-#espeakup
-#ethtool
-#exfatprogs
-##f2fs-tools  # broken
-#fatresize
-#foot
-#fsarchiver
-#gpart
-#gpm
-#gptfdisk
-#grml-zsh-config
-#grub
-#hdparm
-#intel-ucode
-#irssi
-#iw
-#iwd
-#jfsutils
-#kitty
-#ldns
-#less
-#lftp
-#libfido2
-#libusb-compat
-#livecd-sounds
-#lsscsi
-#lvm2
-#lynx
-#man-db
-#man-pages
-#mc
-##mdadm  # broken
-#memtest86plus
-#mkinitcpio
-#mkinitcpio-archiso
-#mkinitcpio-nfs-utils
-#modemmanager
-#mtools
-#nano
-#nbd
-#ndisc6
-#nfs-utils
-#nilfs-utils
-#nmap
-#ntfs-3g
-#nvme-cli
-#open-iscsi
-#open-vm-tools
-#openconnect
-#openpgp-card-tools
-#openssh
-##openvpn  # broken
-#partclone
-##parted  # broken
-#partimage
-#pcsclite
-#ppp
-#pptpclient
-#pv
-#qemu
-#refind
-#reflector
-##rp-pppoe  # Broken
-#rsync
-#rxvt-unicode
-#screen
-#sdparm
-#sequoia-sq
-#sg3_utils
-#smartmontools
-#sof-bin
-#squashfs-tools
-#sudo
-#syslinux
-#systemd
-#tcpdump
-#terminus-font
-#testdisk
-#tmux
-#tpm2-tools
-#tpm2-tss
-#udftools
-#usb_modeswitch
-##usbmuxd  # Broken
-#usbutils
-#vim
-##virtualbox  # Broken
+alsa-utils
+arch-install-scripts
+archinstall
+b43-fwcutter
+base
+bash-completion
+#bcachefs-tools # broken
+bind
+#bolt # broken
+brltty
+btrfs-progs
+clonezilla
+cloud-init
+cryptsetup
+darkhttpd
+ddrescue
+#dhcp  # broken
+dhcpcd
+diffutils
+dmidecode
+#dmraid  # broken
+dnsmasq
+dosfstools
+e2fsprogs
+edk2
+efibootmgr
+espeakup
+ethtool
+exfatprogs
+#f2fs-tools  # broken
+fatresize
+foot
+fsarchiver
+gpart
+gpm
+gptfdisk
+grml-zsh-config
+grub
+hdparm
+intel-ucode
+irssi
+iw
+iwd
+jfsutils
+kitty
+ldns
+less
+lftp
+libfido2
+libusb-compat
+livecd-sounds
+lsscsi
+lvm2
+lynx
+man-db
+man-pages
+mc
+#mdadm  # broken
+memtest86plus
+mkinitcpio
+mkinitcpio-archiso
+mkinitcpio-nfs-utils
+modemmanager
+mtools
+nano
+nbd
+ndisc6
+nfs-utils
+nilfs-utils
+nmap
+ntfs-3g
+nvme-cli
+open-iscsi
+open-vm-tools
+openconnect
+openpgp-card-tools
+openssh
+#openvpn  # broken
+partclone
+#parted  # broken
+partimage
+pcsclite
+ppp
+pptpclient
+pv
+qemu
+refind
+reflector
+#rp-pppoe  # Broken
+rsync
+rxvt-unicode
+screen
+sdparm
+sequoia-sq
+sg3_utils
+smartmontools
+sof-bin
+squashfs-tools
+sudo
+syslinux
+systemd
+tcpdump
+terminus-font
+testdisk
+tmux
+tpm2-tools
+tpm2-tss
+udftools
+usb_modeswitch
+#usbmuxd  # Broken
+usbutils
+vim
+#virtualbox  # Broken
 vpnc
 wireless-regdb
 wireless_tools
